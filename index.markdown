@@ -15,6 +15,10 @@ Below you'll find some of my personal [projects](#projects) <span class="emoji">
 
 ## Projects
 
+### [nsit - Never Say It Twice](https://github.com/thebrankoo/nsit) <span class="emoji">🟢</span> Active
+- Claude Code plugin that remembers what you tell Claude once: decisions, corrections and commands that failed and then worked.
+- Keeps them as lessons and shows each one again only where it applies, in later sessions too.
+
 ### [Anchor - Bet Blocker](https://heyanchor.app) <span class="emoji">🟢</span> Active
 - iOS app that blocks gambling apps and websites using Apple's Screen Time APIs.
 - Shows roast messages on blocked apps, tracks gamble-free streaks with estimated savings, and provides an SOS flow with breathing exercises, physical challenges, and creative tasks.
