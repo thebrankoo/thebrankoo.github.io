@@ -19,6 +19,10 @@ Below you'll find some of my personal [projects](#projects) <span class="emoji">
 - Claude Code plugin that remembers what you tell Claude once: decisions, corrections and commands that failed and then worked.
 - Keeps them as lessons and shows each one again only where it applies, in later sessions too.
 
+### [Bible Flow - Daily Verse Scroll](https://apps.apple.com/us/app/bible-flow-daily-verse-scroll/id6831039522) <span class="emoji">🟢</span> Active
+- iOS app for reading the Bible one verse at a time, with a TikTok-style vertical scroll: swipe up for the next verse, down to go back.
+- Four bundled translations (KJV, WEB, BSB and the Spanish RV1909), plus favorites, bookmarks and personal comments on any verse.
+
 ### [Anchor - Bet Blocker](https://heyanchor.app) <span class="emoji">🟢</span> Active
 - iOS app that blocks gambling apps and websites using Apple's Screen Time APIs.
 - Shows roast messages on blocked apps, tracks gamble-free streaks with estimated savings, and provides an SOS flow with breathing exercises, physical challenges, and creative tasks.
